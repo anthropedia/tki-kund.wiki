@@ -22,5 +22,7 @@ Available languages are English, Swedish, and ideally Arabic (bewarn of right-to
 - create a client (which might just be a reference code, the client demographics  are referenced outside of the TCI)
 - list all completed tests from clients, search for a client reference
 - view the interpretable results of a completed test
+- assign a test to a client
+- search for a client and see pending tests
 
 The interface should be in Swedish (and eventually in English).
