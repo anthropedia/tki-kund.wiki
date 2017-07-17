@@ -1,7 +1,7 @@
 # Swedish TCI
 
 
-## TCI Kund
+## TCI Kunt
 
 1. Access the TCI: type in a unique URL (by hand) or access the tci and enter an access code. Read instructions, select the language. The order (code/language/instructions) is not determinated
 2. Respond to the TCI 3 240 questions
